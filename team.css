@@ -1,0 +1,149 @@
+/* الألوان الأساسية الموحدة */
+:root {
+    --barca-blue: #004d98;
+    --barca-red: #a50044;
+    --gold: #edbb00;
+    --dark-bg: #051123;
+}
+
+body {
+    background-color: var(--dark-bg);
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* --- البار العلوي (نفس ستايل الموقع بالكامل) --- */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 10px 15px;
+    transition: 0.3s;
+    display: block;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    color: var(--gold);
+    background-color: var(--barca-red);
+    border-radius: 5px;
+}
+
+/* --- تنسيق العناوين --- */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 40px 0;
+}
+
+mark {
+    background-color: var(--gold);
+    color: black;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* --- قسم صور التيشرتات --- */
+.num1 {
+    background: linear-gradient(90deg, var(--barca-blue), var(--barca-red));
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.num1 img {
+    width: 250px;
+    /* العرض اللي إنت مختاره */
+    height: 300px;
+    /* ضفنا طول ثابت لتوحيدهم */
+    object-fit: cover;
+    /* دي أهم خاصية: بتخلي الصورة تملا المساحة من غير ما تتمط (Stretch) */
+    border-radius: 20px;
+    margin: 20px;
+    border: 3px solid var(--gold);
+    transition: 0.5s ease;
+    cursor: pointer;
+    background-color: white;
+    /* اختياري: لو الصورة فيها أجزاء شفافة يبان خلفية بيضا */
+}
+
+.num1 img:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0 0 20px var(--gold);
+}
+
+/* --- الترقيم (Pagination) --- */
+.pagination-section {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.pagination-section h3 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pagination a {
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    background-color: var(--barca-red);
+    border: 2px solid var(--gold);
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.pagination a:hover {
+    background-color: var(--barca-blue);
+    transform: translateY(-5px);
+}
+
+/* --- تذييل الصفحة --- */
+.social-footer {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-footer img {
+    width: 35px;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.social-footer img:hover {
+    filter: drop-shadow(0 0 10px var(--gold));
+}

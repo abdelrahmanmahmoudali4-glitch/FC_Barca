@@ -1,0 +1,137 @@
+/* b.css */
+
+:root {
+  --barca-blue: #004d98;
+  --barca-red: #a50044;
+  --gold: #edbb00;
+  --dark-bg: #051123;
+}
+
+body {
+  background-color: var(--dark-bg);
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+/* Navbar الموحد */
+.navbar {
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+  border-bottom: 3px solid var(--gold);
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li {
+  margin: 0 15px;
+}
+
+.navbar li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  padding: 10px 15px;
+  display: block;
+}
+
+.navbar li a:hover {
+  color: var(--gold);
+  background-color: var(--barca-red);
+  border-radius: 5px;
+}
+
+h1 {
+  text-align: center;
+  margin: 40px 0;
+}
+
+mark {
+  background-color: var(--gold);
+  color: black;
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+
+/* كارت اللاعب */
+.player-card {
+  display: flex;
+  align-items: center;
+  max-width: 900px;
+  margin: 20px auto;
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid var(--barca-blue);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.player-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.player-img {
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  border-right: 3px solid var(--gold);
+}
+
+.player-info {
+  flex: 1;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr td:first-child {
+  color: var(--gold);
+  font-weight: bold;
+  width: 40%;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+/* Pagination */
+.pagination {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.pagination a {
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  background-color: var(--barca-red);
+  border: 2px solid var(--gold);
+  margin: 0 5px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.pagination a:hover,
+.active {
+  background-color: var(--gold) !important;
+  color: black !important;
+}

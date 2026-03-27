@@ -1,0 +1,193 @@
+/* الألوان الأساسية الموحدة من صفحاتك */
+:root {
+    --barca-blue: #004d98;
+    --barca-red: #a50044;
+    --gold: #edbb00;
+    --dark-bg: #051123;
+}
+
+body {
+    background-color: var(--dark-bg);
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* --- تنسيق البار العلوي (مطابق للـ Home والـ History) --- */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 10px 15px;
+    transition: 0.3s;
+    display: block;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    color: var(--gold);
+    background-color: var(--barca-red);
+    border-radius: 5px;
+}
+
+/* --- قسم الصور --- */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 30px 0;
+}
+
+mark {
+    background-color: var(--gold);
+    color: black;
+    padding: 0 10px;
+    border-radius: 5px;
+}
+
+.num1 {
+    background: linear-gradient(90deg, var(--barca-blue), var(--barca-red));
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.num1 img {
+    border: 3px solid var(--gold);
+    border-radius: 15px;
+    transition: 0.4s ease;
+    margin: 10px;
+    object-fit: cover;
+}
+
+.main-coach-img {
+    width: 220px;
+    height: 280px;
+}
+
+.img2 {
+    width: 160px;
+    height: 200px;
+    opacity: 0.8;
+}
+
+.num1 img:hover {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* --- تنسيق الجدول --- */
+.table-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 18px;
+}
+
+td {
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:nth-child(even) {
+    background-color: rgba(165, 0, 68, 0.1);
+}
+
+tr td:first-child {
+    font-weight: bold;
+    color: var(--gold);
+    width: 40%;
+}
+
+/* --- الأزرار والتذييل --- */
+.more {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.btn-primary {
+    background-color: var(--barca-red);
+    color: white;
+    border: 2px solid var(--gold);
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--barca-blue);
+    transform: translateY(-3px);
+}
+
+.social-footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-footer img {
+    width: 35px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-footer img:hover {
+    filter: drop-shadow(0 0 8px var(--gold));
+}
+
+@media screen and (max-width: 768px) {
+    .num1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img2 {
+        display: none;
+        /* إخفاء الصور الجانبية في الموبايل لتركيز النظر على المدرب */
+    }
+
+    .main-coach-img {
+        width: 80%;
+        height: auto;
+    }
+
+    table {
+        font-size: 15px;
+    }
+}
